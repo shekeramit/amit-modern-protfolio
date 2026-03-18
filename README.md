@@ -6,7 +6,7 @@ This project showcases my skills, projects, and experience as a Full Stack Devel
 ---
 
 ## 🌐 Live Demo
-🔗 https://your-portfolio-link.com
+🔗 https://amit-modern-protfolio.vercel.app/
 
 ---
 
@@ -44,17 +44,15 @@ Hi, I'm **Amit Kumar**, a passionate Full Stack Developer skilled in building mo
 
 ## 📸 Screenshots
 
-_Add your project screenshots here_
-
 ---
 
 ## 📬 Contact
 
 Feel free to reach out:
 
-- 📧 Email: your-email@example.com
-- 💼 LinkedIn: https://linkedin.com/in/your-profile
-- 🐙 GitHub: https://github.com/your-username
+- 📧 Email: shekeramit@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/amit7277
+- 🐙 GitHub: https://github.com/shekeramit
 
 ---
 
