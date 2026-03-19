@@ -38,13 +38,13 @@ const Navbar = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className={`fixed top-0 z-50 w-full transition-all duration-300 ${
+      className={`fixed top-0 left-0 z-[999] w-full transition-all duration-300 ${
         scrolled
-          ? "glass py-3 shadow-2xl"
+          ? "py-3 shadow-2xl backdrop-blur-md backdrop-saturate-150 bg-white/70 dark:bg-gray-900/70 border-b border-gray-200/20 dark:border-gray-700/20"
           : "bg-transparent py-5"
       }`}
     >
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <motion.div
@@ -54,7 +54,7 @@ const Navbar = () => {
             <div className="p-2 rounded-full bg-gradient-to-r from-purple-600 to-pink-600">
               <Sparkles className="w-5 h-5 text-white" />
             </div>
-            <span className="text-2xl font-bold gradient-text">
+            <span className="text-2xl font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
               Amit Kumar
             </span>
           </motion.div>
@@ -74,7 +74,7 @@ const Navbar = () => {
                 className="relative px-4 py-2 text-gray-700 dark:text-gray-300 font-medium group"
               >
                 {item.label}
-                <span className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-gradient-to-r from-purple-600 to-pink-600 group-hover:w-3/4 transition-all duration-300"></span>
+                <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-gradient-to-r from-purple-600 to-pink-600 group-hover:w-3/4 transition-all duration-300"></span>
               </motion.a>
             ))}
 
@@ -83,7 +83,7 @@ const Navbar = () => {
               whileHover={{ scale: 1.1, rotate: 180 }}
               whileTap={{ scale: 0.9 }}
               onClick={toggleDarkMode}
-              className="ml-4 p-2 rounded-full glass border border-gray-200 dark:border-gray-700 text-gray-800 dark:text-gray-200"
+              className="ml-4 p-2 rounded-full backdrop-blur-md border border-gray-200/30 dark:border-gray-700/30 text-gray-800 dark:text-gray-200"
               aria-label="Toggle dark mode"
             >
               <AnimatePresence mode="wait">
@@ -121,13 +121,12 @@ const Navbar = () => {
             </motion.button>
           </div>
 
-          {/* Mobile menu button */}
-          <div className="lg:hidden flex items-center space-x-4">
+          {/* Mobile Buttons */}
+          <div className="lg:hidden flex items-center space-x-3">
             <motion.button
               whileTap={{ scale: 0.9 }}
               onClick={toggleDarkMode}
-              className="p-2 rounded-full glass border border-gray-200 dark:border-gray-700 text-gray-800 dark:text-gray-200"
-              aria-label="Toggle dark mode"
+              className="p-2 rounded-full backdrop-blur-md border border-gray-200/30 dark:border-gray-700/30 text-gray-800 dark:text-gray-200"
             >
               {isDark ? <Sun size={20} /> : <Moon size={20} />}
             </motion.button>
@@ -136,7 +135,6 @@ const Navbar = () => {
               whileTap={{ scale: 0.9 }}
               onClick={() => setIsOpen(!isOpen)}
               className="p-2 text-gray-700 dark:text-gray-300"
-              aria-label="Toggle menu"
             >
               {isOpen ? <X size={24} /> : <Menu size={24} />}
             </motion.button>
@@ -151,9 +149,9 @@ const Navbar = () => {
               animate={{ opacity: 1, height: "auto" }}
               exit={{ opacity: 0, height: 0 }}
               transition={{ duration: 0.3 }}
-              className="lg:hidden overflow-hidden"
+              className="lg:hidden overflow-hidden w-full"
             >
-              <div className="mt-4 glass rounded-2xl shadow-2xl p-4">
+              <div className="mt-4 backdrop-blur-md bg-white/70 dark:bg-gray-900/70 rounded-2xl shadow-2xl p-4 w-full border border-gray-200/20 dark:border-gray-700/20">
                 {navItems.map((item) => (
                   <motion.a
                     key={item.label}
@@ -168,6 +166,7 @@ const Navbar = () => {
                     {item.label}
                   </motion.a>
                 ))}
+
                 <motion.button
                   whileTap={{ scale: 0.95 }}
                   className="w-full mt-4 px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-semibold rounded-full shadow-lg"
