@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Download, Mail, ChevronDown, Sparkles, MapPin } from "lucide-react";
 import { portfolioData } from "../data/portfolioData";
-import profile from "../assets/profile.jpg";
+import profile from "../assets/profile.png";
 
 const Hero = () => {
   const [text, setText] = useState("");
