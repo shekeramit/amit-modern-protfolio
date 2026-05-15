@@ -7,7 +7,7 @@ export const portfolioData = {
       "Software Developer with experience in building scalable web applications using React, Node.js, and databases. Strong focus on performance, clean UI, and problem-solving.",
     email: "shekeramit@gmail.com",
     phone: "+91 7277558795",
-    resumeLink: "https://drive.google.com/file/d/1Yd9SGxPeO4DDYDh9LTc_dCglwId7Bhzq/view?usp=sharing",
+    resumeLink: "https://drive.google.com/file/d/1-9hFevDlR_4KuawJ7HZ6ie8pewgaR2_E/view?usp=sharing",
     avatar: "https://avatars.githubusercontent.com/u/...",
   },
   experiences: [
